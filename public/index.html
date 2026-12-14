@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlashDigest — Ringkasan instan, secepat Nexus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>⚡ FlashDigest</h1>
+    <p class="tag">Tempel teks atau URL panjang → ringkasan + poin kunci instan.<br>
+    Ditenagai model open-weight di <strong>Fireworks Nexus Auto</strong> — dan kami mengukur kecepatannya secara live.</p>
+    <p id="status" class="status">Mengecek koneksi Nexus…</p>
+  </header>
+
+  <section class="input">
+    <div class="tabs">
+      <button id="tabText" class="active" type="button">Tempel teks</button>
+      <button id="tabUrl" type="button">Dari URL</button>
+    </div>
+    <textarea id="text" rows="9" placeholder="Tempel artikel, catatan, atau teks panjang di sini…"></textarea>
+    <input id="url" type="url" placeholder="https://contoh.com/artikel-panjang" hidden>
+    <div class="controls">
+      <label>Mode:
+        <select id="mode">
+          <option value="singkat">Singkat (1–2 kalimat)</option>
+          <option value="sedang" selected>Sedang (3–5 kalimat)</option>
+          <option value="detail">Detail (paragraf + poin)</option>
+        </select>
+      </label>
+      <button id="go" type="button">⚡ Ringkas sekarang</button>
+    </div>
+  </section>
+
+  <section id="meter" class="meter" hidden>
+    <div class="metric"><span class="label">TTFT — token pertama</span><span id="ttft" class="value">—</span></div>
+    <div class="metric"><span class="label">Total selesai</span><span id="total" class="value">—</span></div>
+    <div class="metric"><span class="label">Model</span><span id="model" class="value small">—</span></div>
+  </section>
+
+  <section id="result" class="result" hidden>
+    <h2>Ringkasan</h2>
+    <p id="summary"></p>
+    <h2>Poin kunci</h2>
+    <ul id="points"></ul>
+    <p id="stubNote" class="stub" hidden>Mode stub — Nexus belum tersambung. Isi FIREWORKS_API_KEY di server untuk ringkasan asli.</p>
+  </section>
+
+  <p id="error" class="error" hidden></p>
+
+  <footer>
+    <p>FlashDigest · Zynth Labs · Dibangun untuk Fireworks Ultra-fast Buildathon 2026 (Indie).<br>
+    Nexus Auto = router Fireworks yang memilih model open-weight tercepat untuk tiap prompt.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

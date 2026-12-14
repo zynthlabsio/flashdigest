@@ -1,0 +1,1 @@
+{"description":"Paste long text or a URL, get an instant summary + key points via an open-weight model on Fireworks Nexus Auto, with a live latency meter (TTFT + total).","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"flashdigest","scripts":{"start":"node server.js"},"version":"0.1.0"}
